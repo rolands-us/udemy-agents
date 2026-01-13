@@ -56,7 +56,7 @@ azure-ai-agents==1.0.1
     #   semantic-kernel
 azure-ai-projects==1.0.0b11
     # via semantic-kernel
-azure-core==1.34.0
+azure-core==1.38.0
     # via
     #   azure-ai-agents
     #   azure-ai-projects
