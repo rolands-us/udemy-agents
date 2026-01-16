@@ -356,7 +356,7 @@ protobuf==6.31.1
     #   opentelemetry-proto
 pure-eval==0.2.3
     # via stack-data
-pyasn1==0.6.1
+pyasn1==0.6.2
     # via
     #   pyasn1-modules
     #   rsa
