@@ -214,7 +214,7 @@ wassima==1.2.2
 wcwidth==0.2.13
 webencodings==0.5.1
 websockets==14.2
-werkzeug==3.1.1
+werkzeug==3.1.5
 widgetsnbextension==4.0.14
 wikipedia==1.4.0
 xxhash==3.5.0
